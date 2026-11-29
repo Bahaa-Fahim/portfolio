@@ -4,11 +4,9 @@ import styles from './Projects.module.css';
 
 const SECONDARY_DELAY_CLASSES = ['reveal-delay-1', 'reveal-delay-2', 'reveal-delay-3'];
 
-function getPreviewUrl(liveUrl) {
-  if (!liveUrl) {
-    return 'localhost:5173';
-  }
-  return liveUrl.replace(/^https?:\/\//, '');
+function getPreviewUrl(project) {
+  const previewUrl = project.live ?? project.github;
+  return previewUrl.replace(/^https?:\/\//, '');
 }
 
 function BrowserPreview({ project }) {
@@ -21,7 +19,7 @@ function BrowserPreview({ project }) {
           <span className={`${styles.dot} ${styles.dotExpand}`} />
         </div>
         <div className={styles.addressBar}>
-          <span className={styles.addressText}>{getPreviewUrl(project.live)}</span>
+          <span className={styles.addressText}>{getPreviewUrl(project)}</span>
         </div>
         <span />
       </div>
