@@ -1,0 +1,257 @@
+.education {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+  padding: var(--section-padding) 0;
+}
+
+.heading {
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-2xl);
+}
+
+/* --- Primary Degree Block --- */
+.degreeList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.degreeItem {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.degreeMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-md);
+}
+
+.period {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+.degreeBadge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
+  background-color: var(--color-accent-subtle);
+  border: 1px solid rgba(200, 169, 126, 0.35);
+  border-radius: var(--border-radius-sm);
+  padding: 0.35rem 0.7rem;
+}
+
+.degreeContent {
+  min-width: 0;
+}
+
+.institution {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.institutionDash {
+  color: var(--color-accent);
+  font-weight: 400;
+}
+
+.faculty {
+  font-weight: 500;
+  font-style: italic;
+  color: var(--color-text-on-dark-secondary);
+}
+
+.degreeField {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-text-on-dark);
+}
+
+/* --- Section Divider --- */
+.divider {
+  position: relative;
+  height: 1px;
+  background-color: var(--color-border-dark);
+  margin: var(--space-3xl) 0 var(--space-2xl);
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3.5rem;
+  height: 2px;
+  transform: translateY(-0.5px);
+  background-color: var(--color-accent);
+}
+
+/* --- Secondary Training Section --- */
+.trainingSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.trainingSubheading {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-on-dark-secondary);
+  margin-bottom: var(--space-xl);
+}
+
+.trainingGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.trainingGridItem {
+  display: flex;
+}
+
+.trainingCard {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--color-surface-dark);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--border-radius-md);
+  padding: var(--space-xl);
+  transition: border-color var(--duration-normal) var(--ease-out),
+              transform var(--duration-normal) var(--ease-out);
+}
+
+.trainingCard:hover {
+  border-color: rgba(200, 169, 126, 0.4);
+  transform: translateY(-2px);
+}
+
+.cardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.trainingInstitution {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-text-on-dark-secondary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--border-radius-sm);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badgeCompleted {
+  background-color: var(--color-accent);
+  color: var(--color-bg-dark);
+  border: 1px solid var(--color-accent);
+}
+
+.badgeInProgress {
+  background-color: transparent;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+}
+
+.checkIcon {
+  flex-shrink: 0;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+  animation: pulseDot 2.4s var(--ease-in-out) infinite;
+}
+
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.trainingTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-text-on-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.trainingDescription {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--color-text-on-dark-secondary);
+}
+
+/* --- Responsive Breakpoints --- */
+@media (min-width: 768px) {
+  .heading {
+    margin-bottom: var(--space-3xl);
+  }
+
+  .degreeItem {
+    grid-template-columns: 220px 1fr;
+    gap: var(--space-2xl);
+    align-items: start;
+  }
+
+  .degreeMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding-top: 0.35rem;
+  }
+
+  .trainingGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+}
